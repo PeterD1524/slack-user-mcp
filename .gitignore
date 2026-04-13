@@ -1,0 +1,7 @@
+bin/
+.mcp.json
+.env
+.env.local
+*.log
+coverage.out
+dist/

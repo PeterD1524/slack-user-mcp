@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "slack-user-mcp": {
+      "command": "./scripts/run-slack-mcp.sh",
+      "env": {
+        "SLACK_CLIENT_ID": "${SLACK_CLIENT_ID}",
+        "SLACK_OAUTH_USE_PKCE": "${SLACK_OAUTH_USE_PKCE:-true}",
+        "SLACK_REDIRECT_URL": "${SLACK_REDIRECT_URL:-https://localhost:8787/oauth/callback}",
+        "SLACK_MCP_ENABLE_WRITE": "${SLACK_MCP_ENABLE_WRITE:-false}"
+      }
+    }
+  }
+}
